@@ -1,0 +1,10 @@
+{
+  "playerName": "PLAYA",
+  "playerHealth": 40,
+  "score": 4,
+  "playerPosition": {
+    "X": 2.1623359,
+    "Y": 0.62871003,
+    "Z": -11.352643
+  }
+}

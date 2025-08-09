@@ -1,0 +1,75 @@
+C:\Users\Maynard Guererro\Desktop\GameNetworkServer\GameNetworkServer\bin\Debug\net9.0\appsettings.Development.json
+C:\Users\Maynard Guererro\Desktop\GameNetworkServer\GameNetworkServer\bin\Debug\net9.0\appsettings.json
+C:\Users\Maynard Guererro\Desktop\GameNetworkServer\GameNetworkServer\bin\Debug\net9.0\Data\data.json
+C:\Users\Maynard Guererro\Desktop\GameNetworkServer\GameNetworkServer\bin\Debug\net9.0\GameNetworkServer.staticwebassets.endpoints.json
+C:\Users\Maynard Guererro\Desktop\GameNetworkServer\GameNetworkServer\bin\Debug\net9.0\GameNetworkServer.exe
+C:\Users\Maynard Guererro\Desktop\GameNetworkServer\GameNetworkServer\bin\Debug\net9.0\GameNetworkServer.deps.json
+C:\Users\Maynard Guererro\Desktop\GameNetworkServer\GameNetworkServer\bin\Debug\net9.0\GameNetworkServer.runtimeconfig.json
+C:\Users\Maynard Guererro\Desktop\GameNetworkServer\GameNetworkServer\bin\Debug\net9.0\GameNetworkServer.dll
+C:\Users\Maynard Guererro\Desktop\GameNetworkServer\GameNetworkServer\bin\Debug\net9.0\GameNetworkServer.pdb
+C:\Users\Maynard Guererro\Desktop\GameNetworkServer\GameNetworkServer\bin\Debug\net9.0\Microsoft.AspNetCore.JsonPatch.dll
+C:\Users\Maynard Guererro\Desktop\GameNetworkServer\GameNetworkServer\bin\Debug\net9.0\Microsoft.AspNetCore.Mvc.NewtonsoftJson.dll
+C:\Users\Maynard Guererro\Desktop\GameNetworkServer\GameNetworkServer\bin\Debug\net9.0\Microsoft.AspNetCore.OpenApi.dll
+C:\Users\Maynard Guererro\Desktop\GameNetworkServer\GameNetworkServer\bin\Debug\net9.0\Microsoft.OpenApi.dll
+C:\Users\Maynard Guererro\Desktop\GameNetworkServer\GameNetworkServer\bin\Debug\net9.0\Newtonsoft.Json.dll
+C:\Users\Maynard Guererro\Desktop\GameNetworkServer\GameNetworkServer\bin\Debug\net9.0\Newtonsoft.Json.Bson.dll
+C:\Users\Maynard Guererro\Desktop\GameNetworkServer\GameNetworkServer\obj\Debug\net9.0\GameNetworkServer.csproj.AssemblyReference.cache
+C:\Users\Maynard Guererro\Desktop\GameNetworkServer\GameNetworkServer\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Users\Maynard Guererro\Desktop\GameNetworkServer\GameNetworkServer\obj\Debug\net9.0\GameNetworkServer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Maynard Guererro\Desktop\GameNetworkServer\GameNetworkServer\obj\Debug\net9.0\GameNetworkServer.AssemblyInfoInputs.cache
+C:\Users\Maynard Guererro\Desktop\GameNetworkServer\GameNetworkServer\obj\Debug\net9.0\GameNetworkServer.AssemblyInfo.cs
+C:\Users\Maynard Guererro\Desktop\GameNetworkServer\GameNetworkServer\obj\Debug\net9.0\GameNetworkServer.csproj.CoreCompileInputs.cache
+C:\Users\Maynard Guererro\Desktop\GameNetworkServer\GameNetworkServer\obj\Debug\net9.0\GameNetworkServer.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\Maynard Guererro\Desktop\GameNetworkServer\GameNetworkServer\obj\Debug\net9.0\GameNetworkServer.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Maynard Guererro\Desktop\GameNetworkServer\GameNetworkServer\obj\Debug\net9.0\rjimswa.dswa.cache.json
+C:\Users\Maynard Guererro\Desktop\GameNetworkServer\GameNetworkServer\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+C:\Users\Maynard Guererro\Desktop\GameNetworkServer\GameNetworkServer\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+C:\Users\Maynard Guererro\Desktop\GameNetworkServer\GameNetworkServer\obj\Debug\net9.0\scopedcss\bundle\GameNetworkServer.styles.css
+C:\Users\Maynard Guererro\Desktop\GameNetworkServer\GameNetworkServer\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\Maynard Guererro\Desktop\GameNetworkServer\GameNetworkServer\obj\Debug\net9.0\staticwebassets.build.json.cache
+C:\Users\Maynard Guererro\Desktop\GameNetworkServer\GameNetworkServer\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\Maynard Guererro\Desktop\GameNetworkServer\GameNetworkServer\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\Maynard Guererro\Desktop\GameNetworkServer\GameNetworkServer\obj\Debug\net9.0\GameNetw.7E371306.Up2Date
+C:\Users\Maynard Guererro\Desktop\GameNetworkServer\GameNetworkServer\obj\Debug\net9.0\GameNetworkServer.dll
+C:\Users\Maynard Guererro\Desktop\GameNetworkServer\GameNetworkServer\obj\Debug\net9.0\refint\GameNetworkServer.dll
+C:\Users\Maynard Guererro\Desktop\GameNetworkServer\GameNetworkServer\obj\Debug\net9.0\GameNetworkServer.pdb
+C:\Users\Maynard Guererro\Desktop\GameNetworkServer\GameNetworkServer\obj\Debug\net9.0\GameNetworkServer.genruntimeconfig.cache
+C:\Users\Maynard Guererro\Desktop\GameNetworkServer\GameNetworkServer\obj\Debug\net9.0\ref\GameNetworkServer.dll
+D:\Users\LeeRon\Downloads\drive-download-20250804T020326Z-1-001\Finals GameNetwork Server\GameNetworkServer\GameNetworkServer\bin\Debug\net9.0\appsettings.Development.json
+D:\Users\LeeRon\Downloads\drive-download-20250804T020326Z-1-001\Finals GameNetwork Server\GameNetworkServer\GameNetworkServer\bin\Debug\net9.0\appsettings.json
+D:\Users\LeeRon\Downloads\drive-download-20250804T020326Z-1-001\Finals GameNetwork Server\GameNetworkServer\GameNetworkServer\bin\Debug\net9.0\Data\data.json
+D:\Users\LeeRon\Downloads\drive-download-20250804T020326Z-1-001\Finals GameNetwork Server\GameNetworkServer\GameNetworkServer\bin\Debug\net9.0\GameNetworkServer.staticwebassets.endpoints.json
+D:\Users\LeeRon\Downloads\drive-download-20250804T020326Z-1-001\Finals GameNetwork Server\GameNetworkServer\GameNetworkServer\bin\Debug\net9.0\GameNetworkServer.exe
+D:\Users\LeeRon\Downloads\drive-download-20250804T020326Z-1-001\Finals GameNetwork Server\GameNetworkServer\GameNetworkServer\bin\Debug\net9.0\GameNetworkServer.deps.json
+D:\Users\LeeRon\Downloads\drive-download-20250804T020326Z-1-001\Finals GameNetwork Server\GameNetworkServer\GameNetworkServer\bin\Debug\net9.0\GameNetworkServer.runtimeconfig.json
+D:\Users\LeeRon\Downloads\drive-download-20250804T020326Z-1-001\Finals GameNetwork Server\GameNetworkServer\GameNetworkServer\bin\Debug\net9.0\GameNetworkServer.dll
+D:\Users\LeeRon\Downloads\drive-download-20250804T020326Z-1-001\Finals GameNetwork Server\GameNetworkServer\GameNetworkServer\bin\Debug\net9.0\GameNetworkServer.pdb
+D:\Users\LeeRon\Downloads\drive-download-20250804T020326Z-1-001\Finals GameNetwork Server\GameNetworkServer\GameNetworkServer\bin\Debug\net9.0\Microsoft.AspNetCore.JsonPatch.dll
+D:\Users\LeeRon\Downloads\drive-download-20250804T020326Z-1-001\Finals GameNetwork Server\GameNetworkServer\GameNetworkServer\bin\Debug\net9.0\Microsoft.AspNetCore.Mvc.NewtonsoftJson.dll
+D:\Users\LeeRon\Downloads\drive-download-20250804T020326Z-1-001\Finals GameNetwork Server\GameNetworkServer\GameNetworkServer\bin\Debug\net9.0\Microsoft.AspNetCore.OpenApi.dll
+D:\Users\LeeRon\Downloads\drive-download-20250804T020326Z-1-001\Finals GameNetwork Server\GameNetworkServer\GameNetworkServer\bin\Debug\net9.0\Microsoft.OpenApi.dll
+D:\Users\LeeRon\Downloads\drive-download-20250804T020326Z-1-001\Finals GameNetwork Server\GameNetworkServer\GameNetworkServer\bin\Debug\net9.0\Newtonsoft.Json.dll
+D:\Users\LeeRon\Downloads\drive-download-20250804T020326Z-1-001\Finals GameNetwork Server\GameNetworkServer\GameNetworkServer\bin\Debug\net9.0\Newtonsoft.Json.Bson.dll
+D:\Users\LeeRon\Downloads\drive-download-20250804T020326Z-1-001\Finals GameNetwork Server\GameNetworkServer\GameNetworkServer\obj\Debug\net9.0\GameNetworkServer.csproj.AssemblyReference.cache
+D:\Users\LeeRon\Downloads\drive-download-20250804T020326Z-1-001\Finals GameNetwork Server\GameNetworkServer\GameNetworkServer\obj\Debug\net9.0\rpswa.dswa.cache.json
+D:\Users\LeeRon\Downloads\drive-download-20250804T020326Z-1-001\Finals GameNetwork Server\GameNetworkServer\GameNetworkServer\obj\Debug\net9.0\GameNetworkServer.GeneratedMSBuildEditorConfig.editorconfig
+D:\Users\LeeRon\Downloads\drive-download-20250804T020326Z-1-001\Finals GameNetwork Server\GameNetworkServer\GameNetworkServer\obj\Debug\net9.0\GameNetworkServer.AssemblyInfoInputs.cache
+D:\Users\LeeRon\Downloads\drive-download-20250804T020326Z-1-001\Finals GameNetwork Server\GameNetworkServer\GameNetworkServer\obj\Debug\net9.0\GameNetworkServer.AssemblyInfo.cs
+D:\Users\LeeRon\Downloads\drive-download-20250804T020326Z-1-001\Finals GameNetwork Server\GameNetworkServer\GameNetworkServer\obj\Debug\net9.0\GameNetworkServer.csproj.CoreCompileInputs.cache
+D:\Users\LeeRon\Downloads\drive-download-20250804T020326Z-1-001\Finals GameNetwork Server\GameNetworkServer\GameNetworkServer\obj\Debug\net9.0\GameNetworkServer.MvcApplicationPartsAssemblyInfo.cs
+D:\Users\LeeRon\Downloads\drive-download-20250804T020326Z-1-001\Finals GameNetwork Server\GameNetworkServer\GameNetworkServer\obj\Debug\net9.0\GameNetworkServer.MvcApplicationPartsAssemblyInfo.cache
+D:\Users\LeeRon\Downloads\drive-download-20250804T020326Z-1-001\Finals GameNetwork Server\GameNetworkServer\GameNetworkServer\obj\Debug\net9.0\rjimswa.dswa.cache.json
+D:\Users\LeeRon\Downloads\drive-download-20250804T020326Z-1-001\Finals GameNetwork Server\GameNetworkServer\GameNetworkServer\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+D:\Users\LeeRon\Downloads\drive-download-20250804T020326Z-1-001\Finals GameNetwork Server\GameNetworkServer\GameNetworkServer\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+D:\Users\LeeRon\Downloads\drive-download-20250804T020326Z-1-001\Finals GameNetwork Server\GameNetworkServer\GameNetworkServer\obj\Debug\net9.0\scopedcss\bundle\GameNetworkServer.styles.css
+D:\Users\LeeRon\Downloads\drive-download-20250804T020326Z-1-001\Finals GameNetwork Server\GameNetworkServer\GameNetworkServer\obj\Debug\net9.0\staticwebassets.build.json
+D:\Users\LeeRon\Downloads\drive-download-20250804T020326Z-1-001\Finals GameNetwork Server\GameNetworkServer\GameNetworkServer\obj\Debug\net9.0\staticwebassets.build.json.cache
+D:\Users\LeeRon\Downloads\drive-download-20250804T020326Z-1-001\Finals GameNetwork Server\GameNetworkServer\GameNetworkServer\obj\Debug\net9.0\staticwebassets.development.json
+D:\Users\LeeRon\Downloads\drive-download-20250804T020326Z-1-001\Finals GameNetwork Server\GameNetworkServer\GameNetworkServer\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+D:\Users\LeeRon\Downloads\drive-download-20250804T020326Z-1-001\Finals GameNetwork Server\GameNetworkServer\GameNetworkServer\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+D:\Users\LeeRon\Downloads\drive-download-20250804T020326Z-1-001\Finals GameNetwork Server\GameNetworkServer\GameNetworkServer\obj\Debug\net9.0\GameNetw.7E371306.Up2Date
+D:\Users\LeeRon\Downloads\drive-download-20250804T020326Z-1-001\Finals GameNetwork Server\GameNetworkServer\GameNetworkServer\obj\Debug\net9.0\GameNetworkServer.dll
+D:\Users\LeeRon\Downloads\drive-download-20250804T020326Z-1-001\Finals GameNetwork Server\GameNetworkServer\GameNetworkServer\obj\Debug\net9.0\refint\GameNetworkServer.dll
+D:\Users\LeeRon\Downloads\drive-download-20250804T020326Z-1-001\Finals GameNetwork Server\GameNetworkServer\GameNetworkServer\obj\Debug\net9.0\GameNetworkServer.pdb
+D:\Users\LeeRon\Downloads\drive-download-20250804T020326Z-1-001\Finals GameNetwork Server\GameNetworkServer\GameNetworkServer\obj\Debug\net9.0\GameNetworkServer.genruntimeconfig.cache
+D:\Users\LeeRon\Downloads\drive-download-20250804T020326Z-1-001\Finals GameNetwork Server\GameNetworkServer\GameNetworkServer\obj\Debug\net9.0\ref\GameNetworkServer.dll
